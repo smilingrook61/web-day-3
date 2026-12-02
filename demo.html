@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+   
+</style>
+
+</head>
+<body>
+    <button id="colorchangebutton">Change Page Color</button>
+
+    <img id="dog" src="https://gallery.yopriceville.com/downloadfullsize/send/14756">
+
+    <script>
+        const button = document.getelementbyid("colorchangebutton");
+        button.addEventListener("click", changepagecolor);
+
+        const dogimage = document.getElementById("dog");
+        dogimage.addEventListener("click", playbark)
+
+        function changepagecolor() {
+            document.body.style.backgroundColor = "red";
+        }
+
+        function playbark() {
+            const barksound = new Audio("gummybear.mp3");
+            barksound.play()
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <img id="kick" src="images/kick.png">
+    
+    <img id="snare" src="images/snare.png">
+
+    <img id="tom1" src="images/tom1.png">
+
+    <img id="tom2" src="images/tom2.png">
+
+    <img id="tom3" src="images/tom3.png">
+
+    <img id="tom4" src="images/tom4.png">
+
+    <img id="crash" src="images/crash.png">
+
+    <br><br><br>
+
+    <button id="button">Change Background Color</button>
+
+    <br><br>
+
+       <button id="button2">Change it back!!</button>
+
+    <script>
+        const kick = document.getElementById("kick");
+        kick.addEventListener("click", playkick)
+
+        const snare = document.getElementById("snare");
+        snare.addEventListener("click", playsnare)
+
+        const tom1 = document.getElementById("tom1");
+        tom1.addEventListener("click", playtom1)
+
+        const tom2 = document.getElementById("tom2");
+        tom2.addEventListener("click", playtom2)
+
+        const tom3 = document.getElementById("tom3");
+        tom3.addEventListener("click", playtom3)
+
+        const tom4 = document.getElementById("tom4");
+        tom4.addEventListener("click", playtom4)
+
+        const crash = document.getElementById("crash");
+        crash.addEventListener("click", playcrash)
+
+        const button = document.getElementById("button");
+        button.addEventListener("click", changepagecolor)
+
+        const button2 = document.getElementById("button2");
+        button2.addEventListener("click", changepagecolor2)
+
+
+        function playkick() {
+            const kick = new Audio("sounds/kick-bass.mp3");
+            kick.play();
+        }
+
+        function playsnare() {
+            const snare = new Audio("sounds/snare.mp3");
+            snare.play();
+        }
+
+        function playtom1() {
+            const tom1 = new Audio("sounds/tom-1.mp3");
+            tom1.play();
+        }
+
+        function playtom2() {
+            const tom2 = new Audio("sounds/tom-2.mp3");
+            tom2.play();
+        }
+
+        function playtom3() {
+            const tom3 = new Audio("sounds/tom-3.mp3");
+            tom3.play();
+        }
+
+        function playtom4() {
+            const tom4 = new Audio("sounds/tom-4.mp3");
+            tom4.play();
+        }
+
+        function playcrash() {
+            const crash = new Audio("sounds/crash.mp3");
+            crash.play();
+        }
+
+        function changepagecolor() {
+            document.body.style.backgroundColor = "pink";
+        }
+
+        function changepagecolor2() {
+            document.body.style.backgroundColor = "white";
+        }
+
+            
+    </script>
+</body>
+</html>
